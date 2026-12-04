@@ -1,26 +1,26 @@
 {
     "meta": {
-        "atualizacao": "03/12 12:29",
-        "dolar": 5.5912
+        "atualizacao": "04/12 18:17",
+        "dolar": 5.3
     },
     "indices": [
         {
             "titulo": "Margem Esmagamento",
-            "valor": "US$ 45.33/t",
-            "status": "ALTA",
-            "sinal": "pos",
+            "valor": "US$ 38.21/t",
+            "status": "NEUTRO",
+            "sinal": "neutral",
             "desc": "Lucro Indústria (Farelo+Óleo vs Grão)"
         },
         {
             "titulo": "Protein Ratio (Boi/Milho)",
-            "valor": "27.3x",
+            "valor": "27.4x",
             "status": "FAVORÁVEL",
             "sinal": "pos",
             "desc": "Poder de compra da Carne sobre Milho"
         },
         {
             "titulo": "Agrologia Market Index",
-            "valor": "9.40 pts",
+            "valor": "9.44 pts",
             "status": "VALORIZADO",
             "sinal": "pos",
             "desc": "Indicador Proprietário (Nobres vs Commodities)"
@@ -34,11 +34,11 @@
                 "status": "ALTA",
                 "sinal": "high"
             },
-            "var_mes": 15.548190222664026,
+            "var_mes": 15.91232889700725,
             "ultimo": {
-                "preco": 494.3021520987132,
-                "vol_fmt": "6,344,0k",
-                "fat_brl": "R$ 17,533.1 M"
+                "preco": 495.8598963614608,
+                "vol_fmt": "6,343,8k",
+                "fat_brl": "R$ 16,671.9 M"
             },
             "grafico": {
                 "labels": [
@@ -49,7 +49,7 @@
                 "data": [
                     429.68,
                     427.79,
-                    494.3
+                    495.86
                 ]
             }
         },
@@ -60,11 +60,11 @@
                 "status": "ALTA",
                 "sinal": "high"
             },
-            "var_mes": 12.675722177604662,
+            "var_mes": 12.378386734143469,
             "ultimo": {
-                "preco": 229.95640180919176,
-                "vol_fmt": "5,684,1k",
-                "fat_brl": "R$ 7,308.3 M"
+                "preco": 229.34957908476403,
+                "vol_fmt": "5,681,9k",
+                "fat_brl": "R$ 6,906.6 M"
             },
             "grafico": {
                 "labels": [
@@ -75,7 +75,7 @@
                 "data": [
                     194.72,
                     204.09,
-                    229.96
+                    229.35
                 ]
             }
         },
@@ -86,11 +86,11 @@
                 "status": "ALTA",
                 "sinal": "high"
             },
-            "var_mes": 25.938860452483446,
+            "var_mes": 23.940545123233413,
             "ultimo": {
-                "preco": 399.2951289894036,
-                "vol_fmt": "1,844,1k",
-                "fat_brl": "R$ 4,117.0 M"
+                "preco": 392.95937547942606,
+                "vol_fmt": "1,791,9k",
+                "fat_brl": "R$ 3,732.0 M"
             },
             "grafico": {
                 "labels": [
@@ -101,7 +101,7 @@
                 "data": [
                     391.81,
                     317.05,
-                    399.3
+                    392.96
                 ]
             }
         },
@@ -112,11 +112,11 @@
                 "status": "ALTA",
                 "sinal": "high"
             },
-            "var_mes": 7.86651678514109,
+            "var_mes": 7.570115927379435,
             "ultimo": {
-                "preco": 1200.9714938814839,
-                "vol_fmt": "220,3k",
-                "fat_brl": "R$ 1,479.4 M"
+                "preco": 1197.6714060364038,
+                "vol_fmt": "202,8k",
+                "fat_brl": "R$ 1,287.4 M"
             },
             "grafico": {
                 "labels": [
@@ -127,7 +127,7 @@
                 "data": [
                     944.06,
                     1113.39,
-                    1200.97
+                    1197.67
                 ]
             }
         },
@@ -138,11 +138,11 @@
                 "status": "ALTA FORTE",
                 "sinal": "high"
             },
-            "var_mes": 15.144427895075587,
+            "var_mes": 15.143177672424397,
             "ultimo": {
-                "preco": 6278.484881605918,
+                "preco": 6278.4167106648,
                 "vol_fmt": "165,4k",
-                "fat_brl": "R$ 5,805.6 M"
+                "fat_brl": "R$ 5,502.4 M"
             },
             "grafico": {
                 "labels": [
@@ -153,7 +153,7 @@
                 "data": [
                     4587.89,
                     5452.7,
-                    6278.48
+                    6278.42
                 ]
             }
         },
@@ -164,11 +164,11 @@
                 "status": "ESTÁVEL",
                 "sinal": "neutral"
             },
-            "var_mes": 8.845821963352002,
+            "var_mes": 8.849593278236648,
             "ultimo": {
-                "preco": 1766.5854295023441,
+                "preco": 1766.6466385575482,
                 "vol_fmt": "338,3k",
-                "fat_brl": "R$ 3,341.3 M"
+                "fat_brl": "R$ 3,167.3 M"
             },
             "grafico": {
                 "labels": [
@@ -179,7 +179,7 @@
                 "data": [
                     1790.47,
                     1623.02,
-                    1766.59
+                    1766.65
                 ]
             }
         },
@@ -190,11 +190,11 @@
                 "status": "ESTÁVEL",
                 "sinal": "neutral"
             },
-            "var_mes": -14.747375531714308,
+            "var_mes": -14.746184012900745,
             "ultimo": {
-                "preco": 5565.027295175517,
+                "preco": 5565.105073833494,
                 "vol_fmt": "286,9k",
-                "fat_brl": "R$ 8,928.3 M"
+                "fat_brl": "R$ 8,463.4 M"
             },
             "grafico": {
                 "labels": [
@@ -205,7 +205,7 @@
                 "data": [
                     4683.69,
                     6527.69,
-                    5565.03
+                    5565.11
                 ]
             }
         },
@@ -216,11 +216,11 @@
                 "status": "BAIXA",
                 "sinal": "low"
             },
-            "var_mes": -6.8885006483313544,
+            "var_mes": -7.556130797677159,
             "ultimo": {
-                "preco": 358.1500944257505,
+                "preco": 355.58207863076706,
                 "vol_fmt": "2,764,9k",
-                "fat_brl": "R$ 5,536.6 M"
+                "fat_brl": "R$ 5,210.6 M"
             },
             "grafico": {
                 "labels": [
@@ -231,7 +231,7 @@
                 "data": [
                     469.28,
                     384.65,
-                    358.15
+                    355.58
                 ]
             }
         },
@@ -246,7 +246,7 @@
             "ultimo": {
                 "preco": 486.9829157395866,
                 "vol_fmt": "1,648,8k",
-                "fat_brl": "R$ 4,489.3 M"
+                "fat_brl": "R$ 4,255.5 M"
             },
             "grafico": {
                 "labels": [
