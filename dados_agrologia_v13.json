@@ -1,7 +1,7 @@
 {
     "meta": {
-        "atualizacao": "23/12 16:25",
-        "dolar": 5.6568
+        "atualizacao": "24/12 16:20",
+        "dolar": 5.6779
     },
     "indices": [
         {
@@ -38,7 +38,7 @@
             "ultimo": {
                 "preco": 495.8598963614608,
                 "vol_fmt": "6,343,8k",
-                "fat_brl": "R$ 17,794.3 M"
+                "fat_brl": "R$ 17,860.7 M"
             },
             "grafico": {
                 "labels": [
@@ -64,7 +64,7 @@
             "ultimo": {
                 "preco": 229.34957908476403,
                 "vol_fmt": "5,681,9k",
-                "fat_brl": "R$ 7,371.6 M"
+                "fat_brl": "R$ 7,399.1 M"
             },
             "grafico": {
                 "labels": [
@@ -90,7 +90,7 @@
             "ultimo": {
                 "preco": 392.95937547942606,
                 "vol_fmt": "1,791,9k",
-                "fat_brl": "R$ 3,983.3 M"
+                "fat_brl": "R$ 3,998.1 M"
             },
             "grafico": {
                 "labels": [
@@ -116,7 +116,7 @@
             "ultimo": {
                 "preco": 1197.6714060364038,
                 "vol_fmt": "202,8k",
-                "fat_brl": "R$ 1,374.1 M"
+                "fat_brl": "R$ 1,379.2 M"
             },
             "grafico": {
                 "labels": [
@@ -142,7 +142,7 @@
             "ultimo": {
                 "preco": 6278.4167106648,
                 "vol_fmt": "165,4k",
-                "fat_brl": "R$ 5,872.8 M"
+                "fat_brl": "R$ 5,894.7 M"
             },
             "grafico": {
                 "labels": [
@@ -168,7 +168,7 @@
             "ultimo": {
                 "preco": 1766.6466385575482,
                 "vol_fmt": "338,3k",
-                "fat_brl": "R$ 3,380.6 M"
+                "fat_brl": "R$ 3,393.2 M"
             },
             "grafico": {
                 "labels": [
@@ -194,7 +194,7 @@
             "ultimo": {
                 "preco": 5565.105073833494,
                 "vol_fmt": "286,9k",
-                "fat_brl": "R$ 9,033.1 M"
+                "fat_brl": "R$ 9,066.8 M"
             },
             "grafico": {
                 "labels": [
@@ -220,7 +220,7 @@
             "ultimo": {
                 "preco": 355.58207863076706,
                 "vol_fmt": "2,764,9k",
-                "fat_brl": "R$ 5,561.4 M"
+                "fat_brl": "R$ 5,582.2 M"
             },
             "grafico": {
                 "labels": [
@@ -246,7 +246,7 @@
             "ultimo": {
                 "preco": 486.9829157395866,
                 "vol_fmt": "1,648,8k",
-                "fat_brl": "R$ 4,541.9 M"
+                "fat_brl": "R$ 4,558.9 M"
             },
             "grafico": {
                 "labels": [
